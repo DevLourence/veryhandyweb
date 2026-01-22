@@ -1,0 +1,12 @@
+# IDEs
+.vscode/
+
+# Logs
+*.log
+
+# Sensitive data
+.env
+
+# Supabase
+supabase/.branch/
+supabase/.temp/
